@@ -1,0 +1,184 @@
+Commercial Vehicles:25
+Car carrier:3
+destination:2
+
+number of a:2
+id:1
+weight:1198
+length:4370
+height:1345
+value:139199
+destination:2
+id:2
+weight:1010
+length:4345
+height:1351
+value:120014
+destination:2
+number of b:4
+id:1
+weight:1427
+length:4422
+height:1448
+value:28478
+destination:1
+id:2
+weight:1490
+length:4289
+height:1457
+value:40303
+destination:1
+id:3
+weight:1519
+length:4503
+height:1481
+value:57969
+destination:2
+id:4
+weight:1356
+length:4493
+height:1473
+value:18632
+destination:1
+number of c:3
+id:1
+weight:2098
+length:4953
+height:1727
+value:67281
+destination:2
+id:2
+weight:1812
+length:4673
+height:1634
+value:111024
+destination:1
+id:3
+weight:1815
+length:4633
+height:1607
+value:10909
+destination:2
+number of d:2
+id:1
+weight:2266
+length:4843
+height:1823
+value:61894
+destination:1
+id:2
+weight:2406
+length:4968
+height:1793
+value:70450
+destination:2
+number of e:4
+id:1
+weight:1153
+length:3995
+height:1440
+value:17609
+destination:2
+id:2
+weight:1066
+length:4049
+height:1325
+value:143767
+destination:1
+id:3
+weight:1090
+length:3579
+height:1379
+value:38469
+destination:2
+id:4
+weight:1054
+length:4017
+height:1430
+value:20872
+destination:1
+number of f:4
+id:1
+weight:1648
+length:4181
+height:1475
+value:39257
+destination:1
+id:2
+weight:1582
+length:4096
+height:1452
+value:48810
+destination:2
+id:3
+weight:1710
+length:4250
+height:1467
+value:44850
+destination:2
+id:4
+weight:1758
+length:4511
+height:1485
+value:40213
+destination:2
+number of g:4
+id:1
+weight:1888
+length:4366
+height:1707
+value:141229
+destination:2
+id:2
+weight:1701
+length:4659
+height:1620
+value:20251
+destination:1
+id:3
+weight:1886
+length:4735
+height:1653
+value:32212
+destination:2
+id:4
+weight:1907
+length:4330
+height:1603
+value:33723
+destination:1
+number of h:2
+id:1
+weight:1723
+length:4622
+height:1762
+value:90790
+destination:2
+id:2
+weight:1982
+length:4674
+height:1800
+value:18045
+destination:2
+
+number of carrier4:1
+id:1
+Deck length:11626
+Deck height:1875
+Deck weight limit:8332
+Number of slots:4
+number of carrier6:0
+number of carrier8:2
+id:1
+Deck length:9288 7010 11433
+Deck height:1773
+Deck weight limit:7521 9766
+Number of slots:8
+id:2
+Deck length:9297 8161 11643
+Deck height:1766
+Deck weight limit:7469 12156
+Number of slots:8
+
+0 380048 
+380048 0 

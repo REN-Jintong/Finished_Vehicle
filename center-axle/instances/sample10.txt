@@ -1,0 +1,286 @@
+Commercial Vehicles:40
+Car carrier:5
+destination:4
+
+number of a:4
+id:1
+weight:1362
+length:3765
+height:1452
+value:53162
+destination:2
+id:2
+weight:1318
+length:4059
+height:1478
+value:148707
+destination:4
+id:3
+weight:1273
+length:4340
+height:1335
+value:50516
+destination:2
+id:4
+weight:1375
+length:3997
+height:1322
+value:11344
+destination:3
+number of b:5
+id:1
+weight:1681
+length:4747
+height:1467
+value:96371
+destination:2
+id:2
+weight:1464
+length:4656
+height:1447
+value:64143
+destination:4
+id:3
+weight:1518
+length:4749
+height:1480
+value:126199
+destination:4
+id:4
+weight:1735
+length:4300
+height:1434
+value:145294
+destination:1
+id:5
+weight:1375
+length:4342
+height:1469
+value:146984
+destination:4
+number of c:5
+id:1
+weight:2141
+length:4676
+height:1793
+value:127522
+destination:1
+id:2
+weight:2066
+length:4588
+height:1762
+value:128898
+destination:4
+id:3
+weight:2033
+length:4744
+height:1766
+value:84707
+destination:2
+id:4
+weight:2001
+length:4896
+height:1661
+value:121707
+destination:3
+id:5
+weight:2128
+length:4534
+height:1754
+value:142728
+destination:2
+number of d:6
+id:1
+weight:2410
+length:4802
+height:1788
+value:60816
+destination:3
+id:2
+weight:2986
+length:4998
+height:1770
+value:58852
+destination:4
+id:3
+weight:2862
+length:4907
+height:1770
+value:97268
+destination:1
+id:4
+weight:2424
+length:4849
+height:1860
+value:113911
+destination:2
+id:5
+weight:2537
+length:4972
+height:1831
+value:134087
+destination:3
+id:6
+weight:2568
+length:4912
+height:1811
+value:25282
+destination:1
+number of e:6
+id:1
+weight:1126
+length:4040
+height:1469
+value:53233
+destination:3
+id:2
+weight:1372
+length:3593
+height:1331
+value:117264
+destination:4
+id:3
+weight:1283
+length:3896
+height:1494
+value:80607
+destination:1
+id:4
+weight:1318
+length:3721
+height:1474
+value:30032
+destination:2
+id:5
+weight:1315
+length:3988
+height:1325
+value:145024
+destination:3
+id:6
+weight:1360
+length:3524
+height:1397
+value:112308
+destination:4
+number of f:5
+id:1
+weight:1581
+length:4023
+height:1439
+value:135130
+destination:4
+id:2
+weight:1628
+length:4322
+height:1532
+value:64455
+destination:2
+id:3
+weight:1786
+length:4439
+height:1523
+value:10664
+destination:4
+id:4
+weight:1363
+length:4564
+height:1533
+value:20604
+destination:2
+id:5
+weight:1307
+length:4065
+height:1465
+value:149588
+destination:4
+number of g:4
+id:1
+weight:1728
+length:4796
+height:1681
+value:79438
+destination:1
+id:2
+weight:1905
+length:4598
+height:1678
+value:16053
+destination:2
+id:3
+weight:1822
+length:4348
+height:1781
+value:34224
+destination:2
+id:4
+weight:2018
+length:4629
+height:1747
+value:52816
+destination:4
+number of h:5
+id:1
+weight:2191
+length:4819
+height:1900
+value:94180
+destination:3
+id:2
+weight:2184
+length:4831
+height:1806
+value:17507
+destination:2
+id:3
+weight:1799
+length:4874
+height:1850
+value:145527
+destination:2
+id:4
+weight:2060
+length:4662
+height:1870
+value:35813
+destination:2
+id:5
+weight:2005
+length:4863
+height:1839
+value:73432
+destination:3
+
+number of carrier4:1
+id:1
+Deck length:11958
+Deck height:1990
+Deck weight limit:8151
+Number of slots:4
+number of carrier6:0
+number of carrier8:4
+id:1
+Deck length:9391 8032 11271
+Deck height:1884
+Deck weight limit:7028 9667
+Number of slots:8
+id:2
+Deck length:9843 7933 11230
+Deck height:1868
+Deck weight limit:7360 8768
+Number of slots:8
+id:3
+Deck length:9449 7760 11304
+Deck height:1789
+Deck weight limit:7250 12445
+Number of slots:8
+id:4
+Deck length:9730 8157 11417
+Deck height:1788
+Deck weight limit:7677 12524
+Number of slots:8
+
+0 226747 280001 226002 
+226747 0 303779 355772 
+280001 303779 0 256310 
+226002 355772 256310 0 

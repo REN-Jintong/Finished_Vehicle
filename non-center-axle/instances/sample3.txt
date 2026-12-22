@@ -1,0 +1,165 @@
+Commercial Vehicles:22
+Car carrier:3
+destination:1
+
+number of a:3
+id:1
+weight:1072
+length:3917
+height:1362
+value:131242
+destination:1
+id:2
+weight:1289
+length:4138
+height:1461
+value:107704
+destination:1
+id:3
+weight:1206
+length:3837
+height:1356
+value:92853
+destination:1
+number of b:4
+id:1
+weight:1654
+length:4738
+height:1412
+value:52297
+destination:1
+id:2
+weight:1601
+length:4519
+height:1412
+value:116916
+destination:1
+id:3
+weight:1500
+length:4423
+height:1430
+value:75523
+destination:1
+id:4
+weight:1454
+length:4578
+height:1540
+value:86874
+destination:1
+number of c:2
+id:1
+weight:1912
+length:4844
+height:1730
+value:44882
+destination:1
+id:2
+weight:1826
+length:4540
+height:1752
+value:89956
+destination:1
+number of d:3
+id:1
+weight:2266
+length:4786
+height:1884
+value:134652
+destination:1
+id:2
+weight:2582
+length:4968
+height:1794
+value:13266
+destination:1
+id:3
+weight:2387
+length:5199
+height:1889
+value:13296
+destination:1
+number of e:2
+id:1
+weight:1142
+length:4179
+height:1423
+value:131540
+destination:1
+id:2
+weight:1371
+length:3608
+height:1322
+value:124041
+destination:1
+number of f:3
+id:1
+weight:1447
+length:4249
+height:1431
+value:105814
+destination:1
+id:2
+weight:1454
+length:4494
+height:1508
+value:105437
+destination:1
+id:3
+weight:1538
+length:4221
+height:1501
+value:77914
+destination:1
+number of g:3
+id:1
+weight:1608
+length:4605
+height:1606
+value:111607
+destination:1
+id:2
+weight:1815
+length:4628
+height:1625
+value:59429
+destination:1
+id:3
+weight:2100
+length:4742
+height:1657
+value:30055
+destination:1
+number of h:2
+id:1
+weight:1908
+length:4977
+height:1876
+value:12303
+destination:1
+id:2
+weight:1953
+length:4798
+height:1760
+value:41028
+destination:1
+
+number of carrier4:1
+id:1
+Deck length:11254
+Deck height:1950
+Deck weight limit:8282
+Number of slots:4
+number of carrier6:1
+id:1
+Deck length:13701
+Deck height:1972
+Deck weight limit:11622
+Number of slots:6
+number of carrier8:1
+id:1
+Deck length:17345
+Deck height:1934
+Deck weight limit:28415
+Number of slots:8
+
+0 
