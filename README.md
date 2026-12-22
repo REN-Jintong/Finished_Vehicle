@@ -1,38 +1,39 @@
 # Finished Vehicle Logistics Loading Benchmark
 
-This repository provides benchmark instances, experimental results, and compiled solver executables for the **finished vehicle logistics loading optimization problem** under two trailer configurations:
+**English** | [中文](README_zh.md)
 
-- **Non-Center-Axle (`non-center-axle/`)**: Standard car carriers without center-axle trailers (originally labeled `simple`).
-- **Center-Axle (`center-axle/`)**: Car carriers including center-axle trailers for 8-slot carriers, which feature segmented deck lengths and dual weight limits (originally labeled `extra`).
+This repository provides benchmark instances, experimental results, and compiled solver executables for the **finished vehicle logistics loading optimization problem** under two car carrier configurations:
+
+- **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers (originally labeled `simple`).
+- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (originally labeled `extra`).
 
 ## Repository Structure
 
 ```text
 Finished_Vehicle/
-├── README.md
-├── non-center-axle/
+├── README.md                              # English documentation (default)
+├── README_zh.md                           # Chinese documentation
+├── non-center-axle-car-carrier/
 │   ├── instances/
-│   │   ├── sample1.txt ... sample109.txt   # 109 benchmark instances
-│   │   └── generate_sample.cpp             # Instance generator (C++)
-│   ├── summary.csv                         # Benchmark results over 10 seeds (0–9)
-│   ├── trans_simple                        # Linux executable
-│   └── trans_simple.exe                    # Windows executable
-└── center-axle/
+│   │   └── sample1.txt ... sample109.txt  # 109 benchmark instances
+│   ├── summary.csv                        # Benchmark results over 10 seeds (0–9)
+│   ├── trans_simple                       # Linux executable
+│   └── trans_simple.exe                   # Windows executable
+└── center-axle-car-carrier/
     ├── instances/
-    │   ├── sample1.txt ... sample15.txt    # 15 benchmark instances
-    │   └── generate_sample.cpp             # Instance generator (C++)
-    ├── summary.csv                         # Benchmark results over 10 seeds (0–9)
-    ├── trans_extra                         # Linux executable
-    └── trans_extra.exe                     # Windows executable
+    │   └── sample1.txt ... sample15.txt   # 15 benchmark instances
+    ├── summary.csv                        # Benchmark results over 10 seeds (0–9)
+    ├── trans_extra                        # Linux executable
+    └── trans_extra.exe                    # Windows executable
 ```
 
 ## Benchmark Suites
 
-### Non-Center-Axle Instances (`non-center-axle/instances/`)
+### Non-Center-Axle Car Carrier Instances (`non-center-axle-car-carrier/instances/`)
 
-109 instances covering small- to large-scale finished vehicle loading problems (18–608 commercial vehicles, 3–60 carriers, 1–10 destinations).
+109 instances covering small- to large-scale finished vehicle loading problems (18–608 commercial vehicles, 3–60 car carriers, 1–10 destinations).
 
-| Carriers | Count | Samples | Commercial Vehicles | Destinations | Time Limit (s) |
+| Car Carriers | Count | Samples | Commercial Vehicles | Destinations | Time Limit (s) |
 | ---: | ---: | :--- | ---: | ---: | ---: |
 | 3 | 9 | `sample1`–`sample9` | 18–29 | 1–3 | 60 |
 | 5 | 20 | `sample10`–`sample29` | 36–82 | 1–9 | 600 |
@@ -45,11 +46,11 @@ Finished_Vehicle/
 | 55 | 10 | `sample90`–`sample99` | 516–526 | 3–10 | 600 |
 | 60 | 10 | `sample100`–`sample109` | 598–608 | 3–10 | 600 |
 
-### Center-Axle Instances (`center-axle/instances/`)
+### Center-Axle Car Carrier Instances (`center-axle-car-carrier/instances/`)
 
-15 instances including center-axle 8-slot carriers (24–81 commercial vehicles, 3–10 carriers, 1–9 destinations).
+15 instances including center-axle 8-slot car carriers (24–81 commercial vehicles, 3–10 car carriers, 1–9 destinations).
 
-| Carriers | Count | Samples | Commercial Vehicles | Destinations | Time Limit (s) |
+| Car Carriers | Count | Samples | Commercial Vehicles | Destinations | Time Limit (s) |
 | ---: | ---: | :--- | ---: | ---: | ---: |
 | 3 | 5 | `sample1`–`sample5` | 24–26 | 1–3 | 600 |
 | 5 | 5 | `sample6`–`sample10` | 39–40 | 2–4 | 600 |
@@ -63,13 +64,13 @@ Each `sample*.txt` file consists of four sections:
 1. **Header**: Total number of commercial vehicles, total number of car carriers, and total number of destinations.
 2. **Commercial Vehicles**: Grouped by 8 vehicle types (`a` through `h`). For each vehicle: `id`, `weight` (kg), `length` (mm), `height` (mm), `value`, and `destination` (1-indexed).
 3. **Car Carriers**: Grouped by 3 capacity types (`carrier4`, `carrier6`, `carrier8`). For each carrier:
-   - `Deck length` (mm): single value for standard carriers; **3 values** for `carrier8` in center-axle instances (corresponding to the segmented decks of the tractor/center-axle configuration).
+   - `Deck length` (mm): single value for full-trailer car carriers; **3 values** for `carrier8` in center-axle car carrier instances (corresponding to the segmented deck lengths of the tractor/center-axle trailer configuration).
    - `Deck height` (mm).
-   - `Deck weight limit` (kg): single value for standard carriers; **2 values** for `carrier8` in center-axle instances.
+   - `Deck weight limit` (kg): single value for full-trailer car carriers; **2 values** for `carrier8` in center-axle car carrier instances (for the tractor and center-axle trailer respectively).
    - `Number of slots`: `4`, `6`, or `8`.
 4. **Distance Matrix**: A symmetric `D × D` matrix of inter-destination distances (m), where `D` is the number of destinations.
 
-Example snippet (non-center-axle header and carrier):
+Example snippet (non-center-axle car carrier header and carrier):
 
 ```text
 Commercial Vehicles:19
@@ -98,7 +99,7 @@ Number of slots:4
 294511 367318 0
 ```
 
-Example `carrier8` entry in a center-axle instance:
+Example `carrier8` entry in a center-axle car carrier instance:
 
 ```text
 number of carrier8:1
@@ -111,7 +112,7 @@ Number of slots:8
 
 ## Results Format (`summary.csv`)
 
-Both `non-center-axle/summary.csv` and `center-axle/summary.csv` report results over 10 independent runs (`seed0` through `seed9`) for each instance.
+Both `non-center-axle-car-carrier/summary.csv` and `center-axle-car-carrier/summary.csv` report results over 10 independent runs (`seed0` through `seed9`) for each instance.
 
 | Column | Description |
 | :--- | :--- |
@@ -130,26 +131,26 @@ Both `non-center-axle/summary.csv` and `center-axle/summary.csv` report results 
 
 ## Usage
 
-Run the compiled solver executable for the corresponding configuration:
+Run the compiled solver executable for the corresponding car carrier configuration:
 
 **Linux:**
 
 ```bash
-# Non-center-axle
-./non-center-axle/trans_simple -i non-center-axle/instances/sample1.txt --seed -1 --t 60 -o output.txt
+# Non-center-axle car carrier
+./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/sample1.txt --seed -1 --t 60 -o output.txt
 
-# Center-axle
-./center-axle/trans_extra -i center-axle/instances/sample1.txt --seed -1 --t 600 -o output.txt
+# Center-axle car carrier
+./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/sample1.txt --seed -1 --t 600 -o output.txt
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-# Non-center-axle
-.\non-center-axle\trans_simple.exe -i .\non-center-axle\instances\sample1.txt --seed -1 --t 60 -o output.txt
+# Non-center-axle car carrier
+.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\sample1.txt --seed -1 --t 60 -o output.txt
 
-# Center-axle
-.\center-axle\trans_extra.exe -i .\center-axle\instances\sample1.txt --seed -1 --t 600 -o output.txt
+# Center-axle car carrier
+.\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\sample1.txt --seed -1 --t 600 -o output.txt
 ```
 
 | Argument | Description |
@@ -158,7 +159,3 @@ Run the compiled solver executable for the corresponding configuration:
 | `--seed <int>` | Random seed (`-1` uses a random seed) |
 | `--t <seconds>` | Runtime limit in seconds |
 | `-o <file>` | Path to the output solution file |
-
-## Generating Additional Instances
-
-Both `non-center-axle/instances/generate_sample.cpp` and `center-axle/instances/generate_sample.cpp` are provided to generate new random instances following the same specification. Compile with a standard C++ compiler (e.g., `g++ -O2 generate_sample.cpp -o generate_sample`) and pass the counts of vehicle types `a`–`h` and carrier types `carrier4`, `carrier6`, `carrier8` via standard input.
