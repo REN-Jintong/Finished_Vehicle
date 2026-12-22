@@ -4,14 +4,14 @@
 
 This repository provides benchmark instances, experimental results, and compiled solver executables for the **finished vehicle logistics loading optimization problem** under two car carrier configurations:
 
-- **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers (originally labeled `simple`).
-- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (originally labeled `extra`).
+- **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers.
+- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits.
 
 ## Repository Structure
 
 ```text
 Finished_Vehicle/
-├── README.md                              # English documentation (default)
+├── README.md                              # English documentation
 ├── README_zh.md                           # Chinese documentation
 ├── non-center-axle-car-carrier/
 │   ├── instances/
