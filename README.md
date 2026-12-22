@@ -7,60 +7,20 @@ This repository provides the benchmark instances, experimental results, and comp
 - **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers (**33 instances**).
 - **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (**8 instances**).
 
-## Repository Structure
+## Find a paper instance
 
-```text
-Finished_Vehicle/
-├── README.md                              # English documentation
-├── README_zh.md                           # Chinese documentation
-├── non-center-axle-car-carrier/
-│   ├── instances/                         # 33 benchmark instances
-│   │   └── sample*.txt
-│   ├── summary.csv                        # Benchmark results over 10 seeds (0–9)
-│   ├── trans_simple                       # Linux executable
-│   └── trans_simple.exe                   # Windows executable
-└── center-axle-car-carrier/
-    ├── instances/                         # 8 benchmark instances
-    │   └── sample*.txt
-    ├── summary.csv                        # Benchmark results over 10 seeds (0–9)
-    ├── trans_extra                        # Linux executable
-    └── trans_extra.exe                    # Windows executable
-```
+[summary_paper.csv](summary_paper.csv) lists all 41 instances. Each row contains the results of 10 runs (seeds 0–9). Find the paper ID in `sample` and pass the relative path in `instance_path` to the solver with `-i`.
 
-## Benchmark Suites
+| Instance directory | Count | Paper IDs | Solver |
+|---|---:|---|---|
+| [Full-trailer](non-center-axle-car-carrier/instances/) | 33 | s2–s5, s13, s22–s26, s28–s30, s33, s35, s36, s40, s46, s50, s51, s55, s57, s60, s61, s64, s70, s86, s87, s91, s92, s102, s103, s108 | `trans_simple` |
+| [With center-axle carriers](center-axle-car-carrier/instances/) | 8 | s1z, s2z, s3z, s4z (two cases), s5z, s7z, s9z | `trans_extra` |
 
-### Non-Center-Axle Car Carrier Instances (`non-center-axle-car-carrier/instances/`)
-
-33 instances covering small- to large-scale finished vehicle loading problems (18–608 commercial vehicles, 3–60 car carriers, 1–10 destinations).
-
-| Car Carriers | Count | Instances | Commercial Vehicles | Destinations | Time Limit (s) |
-| ---: | ---: | :--- | ---: | ---: | ---: |
-| 3 | 4 | `sample2`, `sample3`, `sample4`, `sample5` | 18–25 | 1–2 | 60 |
-| 5 | 8 | `sample13`, `sample22`–`sample26`, `sample28`, `sample29` | 36–82 | 3–9 | 600 |
-| 10 | 2 | `sample30`, `sample33` | 121 | 8–10 | 600 |
-| 15 | 2 | `sample35`, `sample36` | 161–166 | 4–8 | 600 |
-| 20 | 2 | `sample40`, `sample46` | 201–202 | 6–7 | 600 |
-| 30 | 7 | `sample50`, `sample51`, `sample55`, `sample57`, `sample60`, `sample61`, `sample64` | 278–325 | 4–10 | 600 |
-| 35 | 1 | `sample70` | 361 | 6 | 600 |
-| 40 | 2 | `sample86`, `sample87` | 398–403 | 8–10 | 600 |
-| 55 | 2 | `sample91`, `sample92` | 516–522 | 4–10 | 600 |
-| 60 | 3 | `sample102`, `sample103`, `sample108` | 600–608 | 3–10 | 600 |
-
-### Center-Axle Car Carrier Instances (`center-axle-car-carrier/instances/`)
-
-8 instances including center-axle 8-slot car carriers (24–80 commercial vehicles, 3–10 car carriers, 2–9 destinations).
-
-| Car Carriers | Count | Instances | Commercial Vehicles | Destinations | Time Limit (s) |
-| ---: | ---: | :--- | ---: | ---: | ---: |
-| 3 | 4 | `sample1` (`s1z`), `sample2` (`s2z`), `sample3` (`s3z`), `sample4` (`s4z`) | 24–26 | 2–3 | 600 |
-| 5 | 2 | `sample7` (`s7z`), `sample9` (`s9z`) | 39–40 | 2–3 | 600 |
-| 10 | 2 | `sample14` (`s4z`, Table 5), `sample15` (`s5z`) | 77–80 | 7–9 | 600 |
-
-> **Note:** In the non-center-axle suite, instance `sample{k}.txt` corresponds to `s{k}` in the paper. In the center-axle suite, `sample1`–`sample4` correspond to `s1z`–`s4z` (3-carrier instances in Table 6), `sample7` and `sample9` correspond to `s7z` and `s9z`, and `sample14`–`sample15` correspond to the 10-carrier instances labeled `s4z` and `s5z` in Table 5.
+The paper uses `s4z` twice. [Table 2](center-axle-car-carrier/instances/table2/s4z.txt) has 80 commercial vehicles and 10 carriers. [Table 3](center-axle-car-carrier/instances/table3/s4z.txt) has 25 commercial vehicles and 3 carriers. Choose the file by table number.
 
 ## Instance File Format
 
-Each `sample*.txt` file consists of four sections:
+Each `s*.txt` file consists of four sections:
 
 1. **Header**: Total number of commercial vehicles, total number of car carriers, and total number of destinations.
 2. **Commercial Vehicles**: Grouped by 8 vehicle types (`a` through `h`). For each vehicle: `id`, `weight` (kg), `length` (mm), `height` (mm), `value`, and `destination` (1-indexed).
@@ -107,12 +67,12 @@ Deck weight limit:7051 12741
 Number of slots:8
 ```
 
-## Results Format (`summary.csv`)
-
-Both `non-center-axle-car-carrier/summary.csv` and `center-axle-car-carrier/summary.csv` report results over 10 independent runs (`seed0` through `seed9`) for each instance included in the paper.
+## Results format (`summary_paper.csv`)
 
 | Column | Description |
 | :--- | :--- |
+| `type` | Carrier configuration directory |
+| `instance_path` | Input path relative to the repository root |
 | `sample` | Instance name |
 | `car_num` | Number of commercial vehicles |
 | `carrier_num` | Number of car carriers |
@@ -134,20 +94,20 @@ Run the compiled solver executable for the corresponding car carrier configurati
 
 ```bash
 # Non-center-axle car carrier
-./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/sample2.txt --seed -1 --t 60 -o output.txt
+./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/s2.txt --seed -1 --t 60 -o output.txt
 
 # Center-axle car carrier
-./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/sample1.txt --seed -1 --t 600 -o output.txt
+./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/s1z.txt --seed -1 --t 600 -o output.txt
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
 # Non-center-axle car carrier
-.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\sample2.txt --seed -1 --t 60 -o output.txt
+.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\s2.txt --seed -1 --t 60 -o output.txt
 
 # Center-axle car carrier
-.\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\sample1.txt --seed -1 --t 600 -o output.txt
+.\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\s1z.txt --seed -1 --t 600 -o output.txt
 ```
 
 | Argument | Description |
