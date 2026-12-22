@@ -2,10 +2,10 @@
 
 [English](README.md) | **中文**
 
-本仓库提供**整车物流装载优化问题**在两类轿运车配置下的基准算例、实验结果及编译好的求解器可执行文件：
+本仓库仅保留论文实验部分所使用的基准算例、对应的运行结果及编译好的求解器可执行文件，涵盖两类轿运车配置：
 
-- **非中置轴（全挂车式）轿运车（`non-center-axle-car-carrier/`）**：无中置轴挂车的标准/全挂车式轿运车。
-- **中置轴轿运车（`center-axle-car-carrier/`）**：包含 8 车位中置轴轿运车的配置，由牵引车与中置轴挂车组成（建模为前下、前上、后下、后上 4 个甲板），具有分段甲板长度与双载重上限约束。
+- **非中置轴（全挂车式）轿运车（`non-center-axle-car-carrier/`）**：无中置轴挂车的标准/全挂车式轿运车（共 **33 个算例**）。
+- **中置轴轿运车（`center-axle-car-carrier/`）**：包含 8 车位中置轴轿运车的配置，由牵引车与中置轴挂车组成（建模为前下、前上、后下、后上 4 个甲板），具有分段甲板长度与双载重上限约束（共 **8 个算例**）。
 
 ## 仓库目录结构
 
@@ -14,14 +14,14 @@ Finished_Vehicle/
 ├── README.md                              # 英文说明文档
 ├── README_zh.md                           # 中文说明文档
 ├── non-center-axle-car-carrier/
-│   ├── instances/
-│   │   └── sample1.txt ... sample109.txt  # 109 个非中置轴轿运车算例
+│   ├── instances/                         # 33 个论文算例
+│   │   └── sample*.txt
 │   ├── summary.csv                        # 10 个随机种子（0–9）的运行结果汇总
 │   ├── trans_simple                       # Linux 可执行文件
 │   └── trans_simple.exe                   # Windows 可执行文件
 └── center-axle-car-carrier/
-    ├── instances/
-    │   └── sample1.txt ... sample15.txt   # 15 个中置轴轿运车算例
+    ├── instances/                         # 8 个论文算例
+    │   └── sample*.txt
     ├── summary.csv                        # 10 个随机种子（0–9）的运行结果汇总
     ├── trans_extra                        # Linux 可执行文件
     └── trans_extra.exe                    # Windows 可执行文件
@@ -31,31 +31,32 @@ Finished_Vehicle/
 
 ### 非中置轴（全挂车式）轿运车算例（`non-center-axle-car-carrier/instances/`）
 
-共 109 个算例，涵盖从小规模到大规模的整车装载问题（18–608 辆商品车、3–60 辆轿运车、1–10 个目的地）。
+共 33 个算例，涵盖从小规模到大规模的整车装载问题（18–608 辆商品车、3–60 辆轿运车、1–10 个目的地）。
 
-| 轿运车数量 | 算例数 | 算例范围 | 商品车数量 | 目的地数量 | 运行时间上限 (s) |
+| 轿运车数量 | 算例数 | 算例文件 | 商品车数量 | 目的地数量 | 运行时间上限 (s) |
 | ---: | ---: | :--- | ---: | ---: | ---: |
-| 3 | 9 | `sample1`–`sample9` | 18–29 | 1–3 | 60 |
-| 5 | 20 | `sample10`–`sample29` | 36–82 | 1–9 | 600 |
-| 10 | 5 | `sample30`–`sample34` | 116–121 | 6–10 | 600 |
-| 15 | 5 | `sample35`–`sample39` | 154–166 | 3–8 | 600 |
-| 20 | 10 | `sample40`–`sample49` | 191–202 | 3–9 | 600 |
-| 30 | 20 | `sample50`–`sample69` | 276–325 | 3–10 | 600 |
-| 35 | 10 | `sample70`–`sample79` | 352–367 | 3–9 | 600 |
-| 40 | 10 | `sample80`–`sample89` | 393–403 | 3–10 | 600 |
-| 55 | 10 | `sample90`–`sample99` | 516–526 | 3–10 | 600 |
-| 60 | 10 | `sample100`–`sample109` | 598–608 | 3–10 | 600 |
+| 3 | 4 | `sample2`, `sample3`, `sample4`, `sample5` | 18–25 | 1–2 | 60 |
+| 5 | 8 | `sample13`, `sample22`–`sample26`, `sample28`, `sample29` | 36–82 | 3–9 | 600 |
+| 10 | 2 | `sample30`, `sample33` | 121 | 8–10 | 600 |
+| 15 | 2 | `sample35`, `sample36` | 161–166 | 4–8 | 600 |
+| 20 | 2 | `sample40`, `sample46` | 201–202 | 6–7 | 600 |
+| 30 | 7 | `sample50`, `sample51`, `sample55`, `sample57`, `sample60`, `sample61`, `sample64` | 278–325 | 4–10 | 600 |
+| 35 | 1 | `sample70` | 361 | 6 | 600 |
+| 40 | 2 | `sample86`, `sample87` | 398–403 | 8–10 | 600 |
+| 55 | 2 | `sample91`, `sample92` | 516–522 | 4–10 | 600 |
+| 60 | 3 | `sample102`, `sample103`, `sample108` | 600–608 | 3–10 | 600 |
 
 ### 中置轴轿运车算例（`center-axle-car-carrier/instances/`）
 
-共 15 个算例，包含 8 车位中置轴轿运车（24–81 辆商品车、3–10 辆轿运车、1–9 个目的地）。
+共 8 个算例，包含 8 车位中置轴轿运车（24–80 辆商品车、3–10 辆轿运车、2–9 个目的地）。
 
-| 轿运车数量 | 算例数 | 算例范围 | 商品车数量 | 目的地数量 | 运行时间上限 (s) |
+| 轿运车数量 | 算例数 | 算例文件 | 商品车数量 | 目的地数量 | 运行时间上限 (s) |
 | ---: | ---: | :--- | ---: | ---: | ---: |
-| 3 | 5 | `sample1`–`sample5` | 24–26 | 1–3 | 600 |
-| 5 | 5 | `sample6`–`sample10` | 39–40 | 2–4 | 600 |
-| 9 | 1 | `sample13` | 81 | 5 | 600 |
-| 10 | 4 | `sample11`–`sample12`, `sample14`–`sample15` | 77–80 | 7–9 | 600 |
+| 3 | 4 | `sample1`（`s1z`）, `sample2`（`s2z`）, `sample3`（`s3z`）, `sample4`（`s4z`） | 24–26 | 2–3 | 600 |
+| 5 | 2 | `sample7`（`s7z`）, `sample9`（`s9z`） | 39–40 | 2–3 | 600 |
+| 10 | 2 | `sample14`（表 5 中 `s4z`）, `sample15`（`s5z`） | 77–80 | 7–9 | 600 |
+
+> **说明**：非中置轴算例 `sample{k}.txt` 对应论文中的 `s{k}`。中置轴算例中，`sample1`–`sample4` 对应论文表 6 中的 3 辆轿运车算例 `s1z`–`s4z`，`sample7` 与 `sample9` 对应 `s7z` 与 `s9z`，`sample14`–`sample15` 对应表 5 中标记为 `s4z` 与 `s5z` 的 10 辆轿运车算例。
 
 ## 算例文件格式
 
@@ -73,30 +74,26 @@ Finished_Vehicle/
 非中置轴轿运车算例片段示例：
 
 ```text
-Commercial Vehicles:19
+Commercial Vehicles:18
 Car carrier:3
-destination:3
+destination:1
 
-number of a:1
+number of a:...
 id:1
-weight:1047
-length:4021
-height:1378
-value:59569
-destination:3
+weight:...
+length:...
+height:...
+value:...
+destination:1
 ...
 
 number of carrier4:3
 id:1
-Deck length:11976
-Deck height:1936
-Deck weight limit:8003
+Deck length:...
+Deck height:...
+Deck weight limit:...
 Number of slots:4
 ...
-
-0 222998 294511
-222998 0 367318
-294511 367318 0
 ```
 
 中置轴轿运车算例中 `carrier8` 字段示例：
@@ -112,7 +109,7 @@ Number of slots:8
 
 ## 结果文件格式（`summary.csv`）
 
-`non-center-axle-car-carrier/summary.csv` 和 `center-axle-car-carrier/summary.csv` 均记录了每个算例在 10 个独立随机种子（`seed0`–`seed9`）下的运行结果。
+`non-center-axle-car-carrier/summary.csv` 和 `center-axle-car-carrier/summary.csv` 均记录了对应论文算例在 10 个独立随机种子（`seed0`–`seed9`）下的运行结果。
 
 | 列名 | 说明 |
 | :--- | :--- |
@@ -137,7 +134,7 @@ Number of slots:8
 
 ```bash
 # 非中置轴轿运车
-./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/sample1.txt --seed -1 --t 60 -o output.txt
+./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/sample2.txt --seed -1 --t 60 -o output.txt
 
 # 中置轴轿运车
 ./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/sample1.txt --seed -1 --t 600 -o output.txt
@@ -147,7 +144,7 @@ Number of slots:8
 
 ```powershell
 # 非中置轴轿运车
-.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\sample1.txt --seed -1 --t 60 -o output.txt
+.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\sample2.txt --seed -1 --t 60 -o output.txt
 
 # 中置轴轿运车
 .\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\sample1.txt --seed -1 --t 600 -o output.txt
