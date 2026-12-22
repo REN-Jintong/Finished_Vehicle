@@ -14,9 +14,9 @@
 | 算例目录 | 数量 | 论文编号 | 可执行文件 |
 |---|---:|---|---|
 | [全挂式](non-center-axle-car-carrier/instances/) | 33 | s2–s5、s13、s22–s26、s28–s30、s33、s35、s36、s40、s46、s50、s51、s55、s57、s60、s61、s64、s70、s86、s87、s91、s92、s102、s103、s108 | `trans_simple` |
-| [含中置轴](center-axle-car-carrier/instances/) | 8 | s1z、s2z、s3z、s4z（两例）、s5z、s7z、s9z | `trans_extra` |
+| [含中置轴](center-axle-car-carrier/instances/) | 8 | s1z、s2z、s3z、s4z、s7z、s9z、s14z、s15z | `trans_extra` |
 
-论文中有两个不同的 `s4z`。表 2 的 [s4z](center-axle-car-carrier/instances/table2/s4z.txt) 有 80 辆商品车、10 辆轿运车，表 3 的 [s4z](center-axle-car-carrier/instances/table3/s4z.txt) 有 25 辆商品车、3 辆轿运车。请按表号选择文件。
+表 2 的 [s14z](center-axle-car-carrier/instances/s14z.txt) 和 [s15z](center-axle-car-carrier/instances/s15z.txt) 分别包含 80 辆和 77 辆商品车，均配有 10 辆轿运车。表 3 的 [s4z](center-axle-car-carrier/instances/s4z.txt) 包含 25 辆商品车和 3 辆轿运车。汇总表记录模因算法的结果。
 
 ## 算例文件格式
 
