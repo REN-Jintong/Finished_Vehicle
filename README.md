@@ -16,7 +16,7 @@ Look up any of the 40 paper IDs in the `sample` column of [summary_paper.csv](su
 | [Full-trailer](non-center-axle-car-carrier/instances/) | 33 | s2–s5, s13, s22–s26, s28–s30, s33, s35, s36, s40, s46, s50, s51, s55, s57, s60, s61, s64, s70, s86, s87, s91, s92, s102, s103, s108 | `trans_simple` |
 | [With center-axle carriers](center-axle-car-carrier/instances/) | 7 | s1z, s2z, s3z, s4z, s5z, s7z, s9z | `trans_extra` |
 
-In Table 2, [s4z](center-axle-car-carrier/instances/s4z.txt) and [s5z](center-axle-car-carrier/instances/s5z.txt) have 80 and 77 commercial vehicles, respectively, with 10 carriers each. The CSV reports memetic algorithm results.
+The CSV reports memetic algorithm results.
 
 ## Instance File Format
 
@@ -68,8 +68,6 @@ Number of slots:8
 ```
 
 ## Results format (`summary_paper.csv`)
-
-Instances `s2`, `s3`, `s4`, and `s5` were rerun with the published Linux executable and a 600-second limit. Their best objective values match the paper. Times to best and iteration counts come from the reruns.
 
 | Column | Description |
 | :--- | :--- |
