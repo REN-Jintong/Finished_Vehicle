@@ -5,18 +5,18 @@
 本仓库仅保留论文实验部分所使用的基准算例、对应的运行结果及编译好的求解器可执行文件，涵盖两类轿运车配置：
 
 - **非中置轴（全挂车式）轿运车（`non-center-axle-car-carrier/`）**：无中置轴挂车的标准/全挂车式轿运车（共 **33 个算例**）。
-- **中置轴轿运车（`center-axle-car-carrier/`）**：包含 8 车位中置轴轿运车的配置，由牵引车与中置轴挂车组成（建模为前下、前上、后下、后上 4 个甲板），具有分段甲板长度与双载重上限约束（共 **8 个算例**）。
+- **中置轴轿运车（`center-axle-car-carrier/`）**：包含 8 车位中置轴轿运车的配置，由牵引车与中置轴挂车组成（建模为前下、前上、后下、后上 4 个甲板），具有分段甲板长度与双载重上限约束（共 **7 个算例**）。
 
 ## 查找论文算例
 
-[汇总表 summary_paper.csv](summary_paper.csv) 收录 41 个算例，每行对应一个输入文件和 10 次独立运行（种子 0–9）。按论文编号搜索 `sample` 列，将 `instance_path` 列的相对路径传给下方命令的 `-i` 参数。
+[汇总表 summary_paper.csv](summary_paper.csv) 收录 40 个算例，每行对应一个输入文件和 10 次独立运行（种子 0–9）。按论文编号搜索 `sample` 列，将 `instance_path` 列的相对路径传给下方命令的 `-i` 参数。
 
 | 算例目录 | 数量 | 论文编号 | 可执行文件 |
 |---|---:|---|---|
 | [全挂式](non-center-axle-car-carrier/instances/) | 33 | s2–s5、s13、s22–s26、s28–s30、s33、s35、s36、s40、s46、s50、s51、s55、s57、s60、s61、s64、s70、s86、s87、s91、s92、s102、s103、s108 | `trans_simple` |
-| [含中置轴](center-axle-car-carrier/instances/) | 8 | s1z、s2z、s3z、s4z、s7z、s9z、s14z、s15z | `trans_extra` |
+| [含中置轴](center-axle-car-carrier/instances/) | 7 | s1z、s2z、s3z、s7z、s9z、s14z、s15z | `trans_extra` |
 
-表 2 的 [s14z](center-axle-car-carrier/instances/s14z.txt) 和 [s15z](center-axle-car-carrier/instances/s15z.txt) 分别包含 80 辆和 77 辆商品车，均配有 10 辆轿运车。表 3 的 [s4z](center-axle-car-carrier/instances/s4z.txt) 包含 25 辆商品车和 3 辆轿运车。汇总表记录模因算法的结果。
+表 2 的 [s14z](center-axle-car-carrier/instances/s14z.txt) 和 [s15z](center-axle-car-carrier/instances/s15z.txt) 分别包含 80 辆和 77 辆商品车，均配有 10 辆轿运车。汇总表记录模因算法的结果。
 
 ## 算例文件格式
 

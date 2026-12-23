@@ -5,18 +5,18 @@
 This repository provides the benchmark instances, experimental results, and compiled solver executables used in the paper for the **finished vehicle logistics loading optimization problem** under two car carrier configurations:
 
 - **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers (**33 instances**).
-- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (**8 instances**).
+- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (**7 instances**).
 
 ## Find a paper instance
 
-[summary_paper.csv](summary_paper.csv) lists all 41 instances. Each row contains the results of 10 runs (seeds 0–9). Find the paper ID in `sample` and pass the relative path in `instance_path` to the solver with `-i`.
+[summary_paper.csv](summary_paper.csv) lists all 40 instances. Each row contains the results of 10 runs (seeds 0–9). Find the paper ID in `sample` and pass the relative path in `instance_path` to the solver with `-i`.
 
 | Instance directory | Count | Paper IDs | Solver |
 |---|---:|---|---|
 | [Full-trailer](non-center-axle-car-carrier/instances/) | 33 | s2–s5, s13, s22–s26, s28–s30, s33, s35, s36, s40, s46, s50, s51, s55, s57, s60, s61, s64, s70, s86, s87, s91, s92, s102, s103, s108 | `trans_simple` |
-| [With center-axle carriers](center-axle-car-carrier/instances/) | 8 | s1z, s2z, s3z, s4z, s7z, s9z, s14z, s15z | `trans_extra` |
+| [With center-axle carriers](center-axle-car-carrier/instances/) | 7 | s1z, s2z, s3z, s7z, s9z, s14z, s15z | `trans_extra` |
 
-In Table 2, [s14z](center-axle-car-carrier/instances/s14z.txt) and [s15z](center-axle-car-carrier/instances/s15z.txt) have 80 and 77 commercial vehicles, respectively, with 10 carriers each. In Table 3, [s4z](center-axle-car-carrier/instances/s4z.txt) has 25 commercial vehicles and 3 carriers. The CSV reports memetic algorithm results.
+In Table 2, [s14z](center-axle-car-carrier/instances/s14z.txt) and [s15z](center-axle-car-carrier/instances/s15z.txt) have 80 and 77 commercial vehicles, respectively, with 10 carriers each. The CSV reports memetic algorithm results.
 
 ## Instance File Format
 
