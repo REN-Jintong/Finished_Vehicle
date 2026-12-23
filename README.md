@@ -14,9 +14,9 @@ This repository provides the benchmark instances, experimental results, and comp
 | Instance directory | Count | Paper IDs | Solver |
 |---|---:|---|---|
 | [Full-trailer](non-center-axle-car-carrier/instances/) | 33 | s2–s5, s13, s22–s26, s28–s30, s33, s35, s36, s40, s46, s50, s51, s55, s57, s60, s61, s64, s70, s86, s87, s91, s92, s102, s103, s108 | `trans_simple` |
-| [With center-axle carriers](center-axle-car-carrier/instances/) | 7 | s1z, s2z, s3z, s7z, s9z, s14z, s15z | `trans_extra` |
+| [With center-axle carriers](center-axle-car-carrier/instances/) | 7 | s1z, s2z, s3z, s4z, s5z, s7z, s9z | `trans_extra` |
 
-In Table 2, [s14z](center-axle-car-carrier/instances/s14z.txt) and [s15z](center-axle-car-carrier/instances/s15z.txt) have 80 and 77 commercial vehicles, respectively, with 10 carriers each. The CSV reports memetic algorithm results.
+In Table 2, [s4z](center-axle-car-carrier/instances/s4z.txt) and [s5z](center-axle-car-carrier/instances/s5z.txt) have 80 and 77 commercial vehicles, respectively, with 10 carriers each. The CSV reports memetic algorithm results.
 
 ## Instance File Format
 
