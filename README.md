@@ -9,7 +9,7 @@ This repository provides the benchmark instances, experimental results, and comp
 
 ## Find a paper instance
 
-[summary_paper.csv](summary_paper.csv) lists all 40 instances. Each row contains the results of 10 runs (seeds 0–9). Find the paper ID in `sample` and pass the relative path in `instance_path` to the solver with `-i`.
+Look up any of the 40 paper IDs in the `sample` column of [summary_paper.csv](summary_paper.csv). Each instance has 10 independent runs (seeds 0–9) with a 600-second limit per run. The CSV reports actual elapsed times. IDs ending in `z` are in `center-axle-car-carrier/instances/`. All others are in `non-center-axle-car-carrier/instances/`. Append `.txt` to the ID for the filename.
 
 | Instance directory | Count | Paper IDs | Solver |
 |---|---:|---|---|
@@ -69,10 +69,10 @@ Number of slots:8
 
 ## Results format (`summary_paper.csv`)
 
+Instances `s2`, `s3`, `s4`, and `s5` were rerun with the published Linux executable and a 600-second limit. Their best objective values match the paper. Times to best and iteration counts come from the reruns.
+
 | Column | Description |
 | :--- | :--- |
-| `type` | Carrier configuration directory |
-| `instance_path` | Input path relative to the repository root |
 | `sample` | Instance name |
 | `car_num` | Number of commercial vehicles |
 | `carrier_num` | Number of car carriers |
@@ -94,7 +94,7 @@ Run the compiled solver executable for the corresponding car carrier configurati
 
 ```bash
 # Non-center-axle car carrier
-./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/s2.txt --seed -1 --t 60 -o output.txt
+./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/s2.txt --seed -1 --t 600 -o output.txt
 
 # Center-axle car carrier
 ./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/s1z.txt --seed -1 --t 600 -o output.txt
@@ -104,7 +104,7 @@ Run the compiled solver executable for the corresponding car carrier configurati
 
 ```powershell
 # Non-center-axle car carrier
-.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\s2.txt --seed -1 --t 60 -o output.txt
+.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\s2.txt --seed -1 --t 600 -o output.txt
 
 # Center-axle car carrier
 .\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\s1z.txt --seed -1 --t 600 -o output.txt

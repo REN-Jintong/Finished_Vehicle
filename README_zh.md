@@ -9,7 +9,7 @@
 
 ## 查找论文算例
 
-[汇总表 summary_paper.csv](summary_paper.csv) 收录 40 个算例，每行对应一个输入文件和 10 次独立运行（种子 0–9）。按论文编号搜索 `sample` 列，将 `instance_path` 列的相对路径传给下方命令的 `-i` 参数。
+在 [summary_paper.csv](summary_paper.csv) 中按论文编号（`sample`）查找 40 个算例的结果。每个算例独立运行 10 次（种子 0–9），每次限时 600 秒。表中保留实际耗时。编号以 `z` 结尾的算例位于 `center-axle-car-carrier/instances/`，其余位于 `non-center-axle-car-carrier/instances/`，文件名为算例编号加 `.txt`。
 
 | 算例目录 | 数量 | 论文编号 | 可执行文件 |
 |---|---:|---|---|
@@ -69,10 +69,10 @@ Number of slots:8
 
 ## 结果文件格式（`summary_paper.csv`）
 
+算例 `s2`、`s3`、`s4` 和 `s5` 使用仓库中的 Linux 可执行文件重新运行，每次限时 600 秒。最佳目标值与论文一致，获得最佳值的时间和迭代次数取自本次复跑。
+
 | 列名 | 说明 |
 | :--- | :--- |
-| `type` | 轿运车分类目录 |
-| `instance_path` | 相对于仓库根目录的算例路径 |
 | `sample` | 算例名称 |
 | `car_num` | 商品车数量 |
 | `carrier_num` | 轿运车数量 |
@@ -94,7 +94,7 @@ Number of slots:8
 
 ```bash
 # 非中置轴轿运车
-./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/s2.txt --seed -1 --t 60 -o output.txt
+./non-center-axle-car-carrier/trans_simple -i non-center-axle-car-carrier/instances/s2.txt --seed -1 --t 600 -o output.txt
 
 # 中置轴轿运车
 ./center-axle-car-carrier/trans_extra -i center-axle-car-carrier/instances/s1z.txt --seed -1 --t 600 -o output.txt
@@ -104,7 +104,7 @@ Number of slots:8
 
 ```powershell
 # 非中置轴轿运车
-.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\s2.txt --seed -1 --t 60 -o output.txt
+.\non-center-axle-car-carrier\trans_simple.exe -i .\non-center-axle-car-carrier\instances\s2.txt --seed -1 --t 600 -o output.txt
 
 # 中置轴轿运车
 .\center-axle-car-carrier\trans_extra.exe -i .\center-axle-car-carrier\instances\s1z.txt --seed -1 --t 600 -o output.txt
