@@ -1,554 +1,184 @@
-Commercial Vehicles:80
-Car carrier:10
-destination:7
+Commercial Vehicles:25
+Car carrier:3
+destination:2
 
-number of a:11
+number of a:2
 id:1
-weight:1009
-length:4266
-height:1395
-value:38535
-destination:4
-id:2
-weight:1322
-length:3885
-height:1480
-value:39116
-destination:4
-id:3
-weight:1050
-length:4311
-height:1311
-value:62515
-destination:3
-id:4
-weight:1061
-length:4016
-height:1471
-value:127427
-destination:7
-id:5
-weight:1316
-length:4226
-height:1340
-value:118713
-destination:4
-id:6
-weight:1227
-length:4223
-height:1471
-value:22260
-destination:7
-id:7
-weight:1109
-length:4006
-height:1500
-value:47508
-destination:5
-id:8
-weight:1087
-length:3877
-height:1399
-value:40590
-destination:6
-id:9
-weight:1095
-length:4015
-height:1347
-value:122855
-destination:5
-id:10
-weight:1034
-length:4262
-height:1364
-value:104027
-destination:4
-id:11
-weight:1228
-length:3963
-height:1471
-value:116825
+weight:1198
+length:4370
+height:1345
+value:139199
 destination:2
-number of b:10
+id:2
+weight:1010
+length:4345
+height:1351
+value:120014
+destination:2
+number of b:4
 id:1
-weight:1760
-length:4696
-height:1412
-value:80439
-destination:7
-id:2
-weight:1742
-length:4304
-height:1507
-value:55977
-destination:5
-id:3
-weight:1527
-length:4494
-height:1475
-value:65983
-destination:4
-id:4
-weight:1400
-length:4741
-height:1482
-value:17418
-destination:4
-id:5
-weight:1401
-length:4532
-height:1421
-value:140648
-destination:1
-id:6
-weight:1334
-length:4333
-height:1424
-value:72390
-destination:1
-id:7
-weight:1395
-length:4383
-height:1537
-value:63413
-destination:6
-id:8
-weight:1707
-length:4448
-height:1507
-value:35188
-destination:7
-id:9
-weight:1540
-length:4298
-height:1549
-value:33697
-destination:5
-id:10
-weight:1329
-length:4718
-height:1544
-value:60497
-destination:6
-number of c:10
-id:1
-weight:1812
-length:4600
-height:1657
-value:118620
-destination:3
-id:2
-weight:1936
-length:4654
-height:1616
-value:96571
-destination:2
-id:3
-weight:1994
-length:4819
-height:1697
-value:148628
-destination:1
-id:4
-weight:1846
-length:4871
-height:1681
-value:39452
-destination:3
-id:5
-weight:1881
-length:4510
-height:1641
-value:71557
-destination:4
-id:6
-weight:2109
-length:4654
-height:1762
-value:59391
-destination:7
-id:7
-weight:1946
-length:4990
-height:1706
-value:33510
-destination:3
-id:8
-weight:1974
-length:4982
-height:1720
-value:68371
-destination:2
-id:9
-weight:1804
-length:4951
-height:1655
-value:121552
-destination:3
-id:10
-weight:1800
-length:4911
-height:1656
-value:104259
-destination:5
-number of d:9
-id:1
-weight:2352
-length:4823
-height:1790
-value:139321
-destination:3
-id:2
-weight:2939
-length:4786
-height:1790
-value:99931
-destination:7
-id:3
-weight:2948
-length:4874
-height:1799
-value:83623
-destination:4
-id:4
-weight:2705
-length:5057
-height:1824
-value:67729
-destination:7
-id:5
-weight:2916
-length:5164
-height:1899
-value:24014
-destination:5
-id:6
-weight:2594
-length:4929
-height:1801
-value:77122
-destination:2
-id:7
-weight:2350
-length:5002
-height:1805
-value:132989
-destination:3
-id:8
-weight:2659
-length:4979
-height:1877
-value:83481
-destination:3
-id:9
-weight:2511
-length:5153
-height:1886
-value:107258
-destination:3
-number of e:11
-id:1
-weight:1131
-length:4192
-height:1434
-value:87569
-destination:6
-id:2
-weight:1358
-length:3672
-height:1388
-value:78286
-destination:6
-id:3
-weight:1179
-length:3827
-height:1401
-value:71044
-destination:3
-id:4
-weight:1060
-length:3627
-height:1447
-value:109286
-destination:6
-id:5
-weight:1079
-length:4028
-height:1461
-value:125759
-destination:1
-id:6
-weight:1345
-length:3537
-height:1346
-value:24508
-destination:3
-id:7
-weight:1090
-length:3945
-height:1346
-value:141073
-destination:2
-id:8
-weight:1343
-length:4183
-height:1376
-value:52069
-destination:7
-id:9
-weight:1037
-length:3906
-height:1340
-value:78717
-destination:5
-id:10
-weight:1235
-length:3706
-height:1485
-value:98417
-destination:6
-id:11
-weight:1149
-length:3966
-height:1418
-value:13756
-destination:7
-number of f:10
-id:1
-weight:1599
-length:4110
-height:1500
-value:127392
-destination:7
-id:2
-weight:1652
-length:4342
-height:1493
-value:107499
-destination:2
-id:3
-weight:1391
-length:4401
-height:1496
-value:119489
-destination:3
-id:4
-weight:1386
-length:4405
-height:1418
-value:126604
-destination:6
-id:5
-weight:1588
-length:4125
-height:1437
-value:10429
-destination:5
-id:6
-weight:1771
-length:4597
-height:1464
-value:50727
-destination:7
-id:7
-weight:1528
-length:4290
-height:1536
-value:105137
-destination:6
-id:8
-weight:1513
-length:4598
-height:1412
-value:15091
-destination:1
-id:9
-weight:1320
-length:4384
+weight:1427
+length:4422
 height:1448
-value:142141
-destination:2
-id:10
-weight:1534
-length:4319
-height:1540
-value:138310
-destination:4
-number of g:10
-id:1
-weight:1787
-length:4312
-height:1621
-value:10009
-destination:6
-id:2
-weight:1867
-length:4323
-height:1661
-value:92184
-destination:2
-id:3
-weight:1955
-length:4314
-height:1697
-value:69797
-destination:2
-id:4
-weight:2005
-length:4715
-height:1625
-value:118096
-destination:3
-id:5
-weight:1612
-length:4613
-height:1764
-value:149987
+value:28478
 destination:1
-id:6
-weight:1898
-length:4409
-height:1722
-value:113153
-destination:6
-id:7
-weight:2047
-length:4532
-height:1721
-value:103027
-destination:1
-id:8
-weight:1644
-length:4523
-height:1687
-value:116504
-destination:4
-id:9
-weight:1750
-length:4544
-height:1733
-value:111346
-destination:3
-id:10
-weight:2027
-length:4785
-height:1778
-value:100780
-destination:3
-number of h:9
-id:1
-weight:2108
-length:4668
-height:1814
-value:147283
-destination:4
 id:2
-weight:1935
-length:4715
-height:1893
-value:89462
+weight:1490
+length:4289
+height:1457
+value:40303
 destination:1
 id:3
-weight:2111
-length:4848
-height:1861
-value:124881
-destination:4
+weight:1519
+length:4503
+height:1481
+value:57969
+destination:2
 id:4
-weight:2068
-length:4861
-height:1892
-value:51044
+weight:1356
+length:4493
+height:1473
+value:18632
 destination:1
-id:5
-weight:1989
-length:4952
+number of c:3
+id:1
+weight:2098
+length:4953
+height:1727
+value:67281
+destination:2
+id:2
+weight:1812
+length:4673
+height:1634
+value:111024
+destination:1
+id:3
+weight:1815
+length:4633
+height:1607
+value:10909
+destination:2
+number of d:2
+id:1
+weight:2266
+length:4843
+height:1823
+value:61894
+destination:1
+id:2
+weight:2406
+length:4968
 height:1793
-value:57316
+value:70450
 destination:2
-id:6
-weight:1724
-length:4593
-height:1817
-value:129228
+number of e:4
+id:1
+weight:1153
+length:3995
+height:1440
+value:17609
 destination:2
-id:7
-weight:1835
-length:4774
-height:1767
-value:108657
-destination:6
-id:8
-weight:1882
-length:4794
-height:1844
-value:87037
+id:2
+weight:1066
+length:4049
+height:1325
+value:143767
+destination:1
+id:3
+weight:1090
+length:3579
+height:1379
+value:38469
 destination:2
-id:9
-weight:1735
-length:4654
-height:1813
-value:144683
-destination:5
-
-number of carrier4:3
-id:1
-Deck length:11234
-Deck height:1968
-Deck weight limit:10427
-Number of slots:4
-id:2
-Deck length:11825
-Deck height:1857
-Deck weight limit:10335
-Number of slots:4
-id:3
-Deck length:11255
-Deck height:1966
-Deck weight limit:9239
-Number of slots:4
-number of carrier6:3
-id:1
-Deck length:13707
-Deck height:1991
-Deck weight limit:11157
-Number of slots:6
-id:2
-Deck length:13748
-Deck height:1991
-Deck weight limit:11778
-Number of slots:6
-id:3
-Deck length:13746
-Deck height:1966
-Deck weight limit:11653
-Number of slots:6
-number of carrier8:4
-id:1
-Deck length:9407 7763 11614
-Deck height:1861
-Deck weight limit:7893 8789
-Number of slots:8
-id:2
-Deck length:9527 7706 11339
-Deck height:1730
-Deck weight limit:7412 10609
-Number of slots:8
-id:3
-Deck length:9776 8091 11352
-Deck height:1731
-Deck weight limit:7666 8119
-Number of slots:8
 id:4
-Deck length:9110 7891 11396
-Deck height:1890
-Deck weight limit:7613 11055
+weight:1054
+length:4017
+height:1430
+value:20872
+destination:1
+number of f:4
+id:1
+weight:1648
+length:4181
+height:1475
+value:39257
+destination:1
+id:2
+weight:1582
+length:4096
+height:1452
+value:48810
+destination:2
+id:3
+weight:1710
+length:4250
+height:1467
+value:44850
+destination:2
+id:4
+weight:1758
+length:4511
+height:1485
+value:40213
+destination:2
+number of g:4
+id:1
+weight:1888
+length:4366
+height:1707
+value:141229
+destination:2
+id:2
+weight:1701
+length:4659
+height:1620
+value:20251
+destination:1
+id:3
+weight:1886
+length:4735
+height:1653
+value:32212
+destination:2
+id:4
+weight:1907
+length:4330
+height:1603
+value:33723
+destination:1
+number of h:2
+id:1
+weight:1723
+length:4622
+height:1762
+value:90790
+destination:2
+id:2
+weight:1982
+length:4674
+height:1800
+value:18045
+destination:2
+
+number of carrier4:1
+id:1
+Deck length:11626
+Deck height:1875
+Deck weight limit:8332
+Number of slots:4
+number of carrier6:0
+number of carrier8:2
+id:1
+Deck length:9288 7010 11433
+Deck height:1773
+Deck weight limit:7521 9766
+Number of slots:8
+id:2
+Deck length:9297 8161 11643
+Deck height:1766
+Deck weight limit:7469 12156
 Number of slots:8
 
-0 278857 343598 351072 251232 333025 236258 
-278857 0 277119 221836 246363 205954 342267 
-343598 277119 0 379731 328709 265936 368502 
-351072 221836 379731 0 260334 210538 369992 
-251232 246363 328709 260334 0 228456 322889 
-333025 205954 265936 210538 228456 0 340313 
-236258 342267 368502 369992 322889 340313 0 
+0 380048 
+380048 0 
