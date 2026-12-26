@@ -5,18 +5,20 @@
 This repository provides the benchmark instances, experimental results, and compiled solver executables used in the paper for the **finished vehicle logistics loading optimization problem** under two car carrier configurations:
 
 - **Non-Center-Axle Car Carrier (`non-center-axle-car-carrier/`)**: Full-trailer / standard car carriers without center-axle trailers (**33 instances**).
-- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (**7 instances**).
+- **Center-Axle Car Carrier (`center-axle-car-carrier/`)**: Car carriers including center-axle 8-slot car carriers, which consist of a tractor and a center-axle trailer modeled as 4 decks (front-lower, front-upper, rear-lower, rear-upper) with segmented deck lengths and dual weight limits (**8 instances**).
 
 ## Find a paper instance
 
-Look up any of the 40 paper IDs in the `sample` column of [summary_paper.csv](summary_paper.csv). Each instance has 10 independent runs (seeds 0–9) with a 600-second limit per run. The CSV reports actual elapsed times. IDs ending in `z` are in `center-axle-car-carrier/instances/`. All others are in `non-center-axle-car-carrier/instances/`. Append `.txt` to the ID for the filename.
+Look up any of the 41 paper IDs in the `sample` column of [summary_paper.csv](summary_paper.csv). Each instance has 10 independent runs (seeds 0–9) with a 600-second limit per run. The CSV reports actual elapsed times. IDs ending in `z` are in `center-axle-car-carrier/instances/`. All others are in `non-center-axle-car-carrier/instances/`. Append `.txt` to the ID for the filename.
 
 | Instance directory | Count | Paper IDs | Solver |
 |---|---:|---|---|
 | [Full-trailer](non-center-axle-car-carrier/instances/) | 33 | s2–s5, s13, s22–s26, s28–s30, s33, s35, s36, s40, s46, s50, s51, s55, s57, s60, s61, s64, s70, s86, s87, s91, s92, s102, s103, s108 | `trans_simple` |
-| [With center-axle carriers](center-axle-car-carrier/instances/) | 7 | s1z, s2z, s3z, s4z, s5z, s7z, s9z | `trans_extra` |
+| [With center-axle carriers](center-axle-car-carrier/instances/) | 8 | s1z, s2z, s3z, s4z, s5z, s7z, s8z, s9z | `trans_extra` |
 
 The CSV reports memetic algorithm results.
+
+Update note (2026-12-26): the executables and `summary_paper.csv` were regenerated with the Gurobi-consistent loading checks (longitudinal center of gravity checked per deck; dual-deck height limit applied to combined deck heights; front and rear height centers of gravity checked separately on four-deck carriers without a height upper limit), with 10 seeds (0–9) and a 600-second limit per run. Missing paper ID `s8z` was added so all 41 paper IDs are included.
 
 ## Instance File Format
 
